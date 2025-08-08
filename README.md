@@ -25,11 +25,11 @@ Kullanıcı dostu arayüzü sayesinde, kopyala-yapıştır gibi manuel işlemler
 
 Bu projeyi kullanmanın üç yolu vardır:
 
-### **1\. Hızlı Başlangıç (Demo Dosyası)**
+### **1\. Hızlı Başlangıç (.xlsm Dosyası)**
 
 Projeyi hızlıca denemek için en kolay yöntem budur.
 
-1. **RaporlamaAraci\_DEMO.xlsm** dosyasını indirin.  
+1. **Kitap1Makro Deneme.xlsm** dosyasını indirin.  
 2. Dosyayı açın ve üstteki sarı uyarı çubuğunda \*\*"İçeriği Etkinleştir"\*\*e tıklayın.  
 3. Sayfadaki "Raporu Başlat" düğmesine tıklayarak test verisi üzerinde deneyin.
 
@@ -37,7 +37,7 @@ Projeyi hızlıca denemek için en kolay yöntem budur.
 
 Aracı kendi Excel'inize kalıcı bir özellik olarak eklemek için bu adımları izleyin.
 
-1. **Eklenti** klasöründeki **GunlukRaporlamaEklentisi.xlam** dosyasını indirin.  
+1. **Eklenti** klasöründeki **makro.xlam** dosyasını indirin.  
 2. İndirdiğiniz dosyaya çift tıklayarak Excel'de açın.  
 3. Excel'de Dosya \> Seçenekler \> Eklentiler'e gidin.  
 4. Alttaki "Yönet:" kısmında "Excel Eklentileri" seçiliyken Git...'e basın.  
@@ -51,6 +51,7 @@ Projeyi kendi VBA ortamınızda kurmak veya kodları incelemek için:
 1. KaynakKodlar klasöründeki .bas ve .frm dosyalarını indirin.  
 2. Kendi .xlsm dosyanızda ALT+F11 ile VBA Düzenleyici'yi açın.  
 3. File \> Import File... menüsü ile önce **Module1.bas** dosyasını, sonra **frmReportOptions.frm** dosyasını projenize dahil edin.
+4. Form dizaynını kendiniz oluşturun, kodlarda kullanılan bileşenler tabloda yer alıyor.
 
 Element Türü	(Name) Özelliği
 | Element Türü | (Name) Özelliği |
